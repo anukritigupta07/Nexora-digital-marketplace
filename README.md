@@ -337,11 +337,3 @@ This project is licensed under the MIT License.
 * Portfolio: `https://anukritigupta-portfolio.vercel.app/`
 
 ---
-
-<p align="center">
-
-### Nexora — Buy. Sell. Create.
-
-Built with ❤️ using the MERN stack.
-
-</p>
